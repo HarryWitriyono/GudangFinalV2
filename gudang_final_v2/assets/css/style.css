@@ -1,0 +1,10 @@
+body.bg-slate {
+    background-color: #0f172a;
+    color: #111827;
+}
+.card {
+    border-radius: 0.75rem;
+}
+.navbar-brand {
+    font-weight: 600;
+}
